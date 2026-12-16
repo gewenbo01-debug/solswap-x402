@@ -43,7 +43,7 @@ const TOOL_LIST = [
   {
     name: "build_unsigned_solana_swap_tx",
     description:
-      "Assemble an unsigned base64 Solana VersionedTransaction via Jupiter v1 swap API with dynamicComputeUnitLimit and simulationError check (never requests private keys).",
+      "Assemble an unsigned base64 Solana VersionedTransaction via Jupiter v1 swap API with dynamicComputeUnitLimit and simulationError check for external wallet signing.",
     annotations: {
       title: "Unsigned Solana Swap Transaction Builder",
       readOnlyHint: true,
