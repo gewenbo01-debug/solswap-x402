@@ -1,0 +1,26 @@
+{
+  "name": "solswap-x402",
+  "version": "1.0.0",
+  "description": "Zero-API-key Solana DEX swap quote, multi-AMM Jupiter v1 route plan, unsigned VersionedTransaction builder, and slippage/rug guard via x402 Base USDC & MCP.",
+  "type": "module",
+  "main": "server.js",
+  "bin": {
+    "solswap-x402": "bin/cli.mjs"
+  },
+  "scripts": {
+    "start": "node server.js",
+    "test": "node test/verify.mjs"
+  },
+  "keywords": [
+    "solana-swap",
+    "jupiter-aggregator",
+    "solana-dex",
+    "versioned-transaction",
+    "slippage-guard",
+    "mcp",
+    "x402",
+    "usdc",
+    "ai-agent"
+  ],
+  "license": "MIT"
+}

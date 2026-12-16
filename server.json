@@ -1,0 +1,16 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.gewenbo01-debug/solswap-x402",
+  "description": "Zero-key Solana Jupiter v1 DEX swap quotes, unsigned VersionedTransaction & slippage guard MCP.",
+  "repository": {
+    "url": "https://github.com/gewenbo01-debug/solswap-x402",
+    "source": "github"
+  },
+  "version": "1.0.0",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://solswap.psyverse.fun/mcp"
+    }
+  ]
+}
