@@ -1,5 +1,7 @@
 # SolSwap x402 · Solana DEX Swap Quote & Unsigned Jupiter Transaction Oracle
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-gewenbo01-debug-solswap-x402-ce29cd14/badge.svg)](https://www.tensorblock.co/mcp/servers/github-gewenbo01-debug-solswap-x402-ce29cd14)
+
 Zero-API-key Solana DEX swap quote, multi-AMM Jupiter v1 route plan, unsigned `VersionedTransaction` builder, and pre-trade slippage/rug guard via Base USDC x402 & Streamable HTTP/stdio MCP.
 
 ## Links
